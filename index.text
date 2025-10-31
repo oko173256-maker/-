@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام أبو مياز المتكامل</title>
+    <meta name="description" content="نظام أبو مياز المتكامل - التجارة، التعليم، الطب، العروض">
+    <meta name="theme-color" content="#1a5276">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="assets/icon-192.png">
+    
+    <!-- الخطوط -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- أيقونات Material -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- شاشة التحميل -->
+    <div id="splash-screen" class="splash-screen">
+        <div class="splash-content">
+            <div class="logo">
+                <i class="material-icons">business</i>
+            </div>
+            <h1>نظام أبو مياز المتكامل</h1>
+            <p>جاري التحميل...</p>
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- التطبيق الرئيسي -->
+    <div id="app" class="app hidden">
+        <!-- شريط العنوان -->
+        <header class="app-bar">
+            <div class="app-bar-content">
+                <button class="menu-btn" onclick="toggleSidebar()">
+                    <i class="material-icons">menu</i>
+                </button>
+                <div class="app-title">
+                    <i class="material-icons" id="header-icon">business</i>
+                    <div>
+                        <h1 id="header-title">النظام التجاري</h1>
+                        <span id="header-subtitle">أبو مياز للتجارة والاستيراد</span>
+                    </div>
+                </div>
+                <div class="app-actions">
+                    <button class="icon-btn" onclick="showNotifications()">
+                        <i class="material-icons">notifications</i>
+                        <span class="badge">3</span>
+                    </button>
+                    <button class="icon-btn" onclick="toggleTheme()">
+                        <i class="material-icons" id="theme-icon">dark_mode</i>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- القائمة الجانبية -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="user-info">
+                    <div class="user-avatar">
+                        <i class="material-icons">person</i>
+                    </div>
+                    <div class="user-details">
+                        <h3>حبيب القدسي</h3>
+                        <p>مدير إدارة التشفير والتكويد الطبي</p>
+                    </div>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <div class="nav-section">
+                    <h4>الأنظمة المتكاملة</h4>
+                    <a href="#commercial" class="nav-item active" onclick="changeSystem('commercial')">
+                        <i class="material-icons">business</i>
+                        <span>النظام التجاري</span>
+                    </a>
+                    <a href="#educational" class="nav-item" onclick="changeSystem('educational')">
+                        <i class="material-icons">school</i>
+                        <span>النظام التعليمي</span>
+                    </a>
+                    <a href="#medical" class="nav-item" onclick="changeSystem('medical')">
+                        <i class="material-icons">medical_services</i>
+                        <span>النظام الطبي</span>
+                    </a>
+                    <a href="#offers" class="nav-item" onclick="changeSystem('offers')">
+                        <i class="material-icons">local_offer</i>
+                        <span>عروض أبو مياز</span>
+                    </a>
+                </div>
+
+                <div class="nav-section">
+                    <h4>الأدوات</h4>
+                    <a href="#reports" class="nav-item">
+                        <i class="material-icons">analytics</i>
+                        <span>التقارير</span>
+                    </a>
+                    <a href="#settings" class="nav-item">
+                        <i class="material-icons">settings</i>
+                        <span>الإعدادات</span>
+                    </a>
+                    <a href="#help" class="nav-item">
+                        <i class="material-icons">help</i>
+                        <span>المساعدة</span>
+                    </a>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- المحتوى الرئيسي -->
+        <main class="main-content">
+            <!-- النظام التجاري -->
+            <section id="commercial" class="system-content active">
+                <div class="content-header">
+                    <h2>النظام التجاري</h2>
+                    <p>إدارة الفواتير والمخزون والعملاء والمبيعات</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="material-icons">receipt</i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>١٢٥٬٠٠٠ ر.س</h3>
+                            <p>إجمالي المبيعات</p>
+                            <span class="stat-change positive">+١٥٪</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="material-icons">inventory</i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>٣٤٥</h3>
+                            <p>الفواتير</p>
+                            <span class="stat-change positive">+٨٪</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="material-icons">people</i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>١٬٢٣٤</h3>
+                            <p>العملاء</p>
+                            <span class="stat-change positive">+١٢٪</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="material-icons">warehouse</i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>٥٦٧</h3>
+                            <p>المخزون</p>
+                            <span class="stat-change negative">-٢٪</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modules-grid">
+                    <div class="module-card" onclick="openModule('invoices')">
+                        <div class="module-icon">
+                            <i class="material-icons">receipt_long</i>
+                        </div>
+                        <h3>الفواتير</h3>
+                        <p>إدارة الفواتير والمستحقات</p>
+                    </div>
+
+                    <div class="module-card" onclick="openModule('inventory')">
+                        <div class="module-icon">
+                            <i class="material-icons">inventory_2</i>
+                        </div>
+                        <h3>المخزون</h3>
+                        <p>مراقبة وإدارة المخزون</p>
+                    </div>
+
+                    <div class="module-card" onclick="openModule('customers')">
+                        <div class="module-icon">
+                            <i class="material-icons">groups</i>
+                        </div>
+                        <h3>العملاء</h3>
+                        <p>إدارة بيانات العملاء</p>
+                    </div>
+
+                    <div class="module-card" onclick="openModule('sales')">
+                        <div class="module-icon">
+                            <i class="material-icons">trending_up</i>
+                        </div>
+                        <h3>المبيعات</h3>
+                        <p>تقارير وتحليلات المبيعات</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- النظام التعليمي -->
+            <section id="educational" class="system-content">
+                <!-- محتوى النظام التعليمي -->
+            </section>
+
+            <!-- النظام الطبي -->
+            <section id="medical" class="system-content">
+                <!-- محتوى النظام الطبي -->
+            </section>
+
+            <!-- عروض أبو مياز -->
+            <section id="offers" class="system-content">
+                <!-- محتوى العروض -->
+            </section>
+        </main>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+{
+    "name": "نظام أبو مياز المتكامل",
+    "short_name": "أبو مياز",
+    "description": "نظام متكامل لإدارة الأعمال التجارية والتعليمية والطبية مع عروض حصرية",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#1a5276",
+    "theme_color": "#1a5276",
+    "orientation": "portrait",
+    "scope": "/",
+    "lang": "ar",
+    "dir": "rtl",
+    "categories": ["business", "education", "medical", "productivity"],
+    "icons": [
+        {
+            "src": "assets/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "assets/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ],
+    "screenshots": [
+        {
+            "src": "assets/screenshot1.png",
+            "sizes": "640x320",
+            "type": "image/png",
+            "form_factor": "wide",
+            "label": "لوحة تحكم النظام التجاري"
+        }
+    ]
+}
